@@ -8,7 +8,7 @@
 7. Clock in 
 8. Sign In using pin
 9. Save Order
-10.Send Order
+10. Send Order
 
 ### API - Phase 2
 1. View Saved Orders

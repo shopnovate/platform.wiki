@@ -1,4 +1,4 @@
-Field to pass as header
+##Mandatory fields to pass as header
 #### Content-Type application/json
 
 ### API - Phase 1

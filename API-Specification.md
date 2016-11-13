@@ -1,5 +1,5 @@
 ##Mandatory fields to pass as header
-#### Content-Type application/json
+* #### Content-Type application/json
 
 ### API - Phase 1
 1. Get list of top categories

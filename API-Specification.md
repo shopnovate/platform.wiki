@@ -9,17 +9,18 @@
 8. Sign In using pin
 9. Save Order
 10. Send Order
+11. Complete Order
 
 ### API - Phase 2
 1. View Saved Orders
 2. Find Order by Id
 3. Return an order
 4. Exchange an order
-5. Email receipt
-6. Search Customer 
-7. Add customer
-8. Link customer
+5. Search Customer
+6. Add customer
+7. Today's Orders
+8. Link order to customer
 9. Display customer's order
-10. Today's Order
+10. Email receipt
 11. Discount Item
 12. Discount Order

@@ -12,7 +12,12 @@
 11. Complete Order
 
 ### API - Phase 2
-1. View Saved Orders
+
+####Orders 
+
+For order, the default behaviour is to get orders history of orders with 'Submitted' status: <http://localhost:8080/api/v1/orders/>
+
+##### 1. View Saved Orders
 2. Find Order by Id
 3. Return an order
 4. Exchange an order

@@ -4,11 +4,11 @@
 3. Get product list of a category
 4. Get products based on search
 5. Get product details by id
-6. Save Order
-7. Send Order
-8. Clock in 
-9. Clock out
-10. Sign In using pin
+6. Clock out
+7. Clock in 
+8. Sign In using pin
+9. Save Order
+10.Send Order
 
 ### API - Phase 2
 1. View Saved Orders

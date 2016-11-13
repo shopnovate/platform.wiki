@@ -1,3 +1,6 @@
+Field to pass as header
+#### Content-Type application/json
+
 ### API - Phase 1
 1. Get list of top categories
 2. Get list of sub categories of a category
@@ -25,7 +28,12 @@ For order, the default behaviour is to get orders history of orders with 'Submit
 6. Add customer
 7. Today's Orders
 8. Link order to customer
-9. Display customer's order
+9. Display orders for customers 
+
+http://localhost:8080/api/v1/orders/
+
+where customerId is passed as content header
+
 10. Email receipt
 11. Discount Item
 12. Discount Order

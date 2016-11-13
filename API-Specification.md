@@ -11,15 +11,15 @@
 10. Sign In using pin
 
 ### API - Phase 2
-View Saved Orders
-Find Order by Id
-Return an order
-Exchange an order
-Email receipt
-Search Customer 
-Add customer
-Link customer
-Display customer's order
-Today's Order
-Discount Item
-Discount Order
+1. View Saved Orders
+2. Find Order by Id
+3. Return an order
+4. Exchange an order
+5. Email receipt
+6. Search Customer 
+7. Add customer
+8. Link customer
+9. Display customer's order
+10. Today's Order
+11. Discount Item
+12. Discount Order

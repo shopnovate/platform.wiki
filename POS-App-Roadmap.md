@@ -1,4 +1,4 @@
-## Phase 1
+## Release v0.1
 
 * User Login via PIN (Sprint 1)
 * Clock out/in (Sprint 1)
@@ -7,7 +7,7 @@
 * Adding editing, removing order items and ordering (save, send and complete) (Sprint 3/4)
 * Pay by cash (Sprint 4/5)
 
-## Phase 2
+## Release v0.2
 
 * Search Order (Sprint 5)
 * Exchange/Return an order (Sprint 6)
@@ -15,7 +15,7 @@
 * Add Customer link customer (Sprint 7)
 * Display customer's order (Sprint 7/8)
 
-## Phase 3
+## Release v0.3
 * Working Offline 
 * Syncing up on enabling internet
 * Discounting an order/order item

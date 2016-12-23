@@ -18,3 +18,4 @@
 ## Phase 3
 * Working Offline 
 * Syncing up on enabling internet
+* Discounting an order/order item

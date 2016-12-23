@@ -16,3 +16,5 @@
 * Display customer's order (Sprint 7/8)
 
 ## Phase 3
+* Working Offline 
+* Syncing up on enabling internet
